@@ -29,18 +29,19 @@ Avec un IDE, coder devient plus rapide, organisé et plus facile à déboguer.
 5. Ouvrir PyCharm, créer un nouveau projet et sélectionner l’interpréteur Python installé sur ton PC.  
 
 
-# ===========================
-# PREMIER PROGRAMME PYTHON
-# ===========================
+ ===========================
+ PREMIER PROGRAMME PYTHON
+ ===========================
 
-# Ce programme demande le nom et l’âge de l’utilisateur,
-# puis affiche un message personnalisé.
+ Ce programme demande le nom et l’âge de l’utilisateur,
+ puis affiche un message personnalisé.
 
-# Demande du nom
+Demande du nom
 nom = input("Quel est ton nom ? ")
 
-# Demande de l’âge
+Demande de l’âge
+
 age = int(input("Quel âge as-tu ? "))
 
-# Affichage du message
+Affichage du message
 print(f"Bonjour {nom}, tu as {age} ans ! Bienvenue dans le monde de Python 🚀")

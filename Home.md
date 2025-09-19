@@ -27,4 +27,3 @@ Avec un IDE, coder devient plus rapide, organisé et plus facile à déboguer.
 3. Prendre la version "Community Edition" qui est gratuite.  
 4. Lancer le fichier téléchargé et suivre les instructions pour installer PyCharm.  
 5. Ouvrir PyCharm, créer un nouveau projet et sélectionner l’interpréteur Python installé sur ton PC.  
-
